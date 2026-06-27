@@ -1,0 +1,20 @@
+{
+  "name": "yt-downloader-backend",
+  "version": "1.0.0",
+  "description": "Backend Express para extrair metadados e streamar audio do YouTube.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@choewy/yt-dlp": "^1.1.0",
+    "@distube/ytdl-core": "^4.16.12",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "ffmpeg-static": "^5.2.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
